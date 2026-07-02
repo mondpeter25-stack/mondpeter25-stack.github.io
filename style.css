@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: green;
+    color: #333;
+    padding: 20px;
+}
+
+.calculator-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.instruction {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.category-section {
+    border: 1px solid #dcdde1;
+    border-radius: 6px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    background-color: #fafbfc;
+}
+
+legend {
+    font-weight: bold;
+    color: #2980b9;
+    padding: 0 10px;
+}
+
+.weight-setting {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.weight-setting input {
+    width: 80px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.inputs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.inputs-grid input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #219653;
+}
+
+.results-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e8f4f8;
+    border-left: 5px solid #2980b9;
+    border-radius: 4px;
+}
+
+.hidden {
+    display: none;
+}
+
+.results-box h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 20px;
+}
+
+#breakdown-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+#breakdown-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #d2e4ee;
+}
+
+.final-score {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px dashed #2980b9;
+}
+
+.final-score h3 {
+    margin: 5px 0;
+}
+
+#overall-percentage, #letter-grade {
+    color: #27ae60;
+    font-weight: bold;
+}

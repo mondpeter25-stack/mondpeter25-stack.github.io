@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Weight Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1>Grade Weight Calculator</h1>
+        <p class="instruction">Enter scores as fractions (e.g., 15/20 or 8.5/10). Set custom weights for each category.</p>
+
+        <!-- Category: Tests -->
+        <fieldset class="category-section">
+            <legend>Tests</legend>
+            <div class="weight-setting">
+                <label for="test-weight">Category Weight (%):</label>
+                <input type="number" id="test-weight" min="0" max="100" placeholder="e.g., 25" value="25">
+            </div>
+            <div class="inputs-grid">
+                <input type="text" id="test1" placeholder="Test 1 (e.g., 18/20)">
+                <input type="text" id="test2" placeholder="Test 2">
+                <input type="text" id="test3" placeholder="Test 3">
+                <input type="text" id="test4" placeholder="Test 4">
+            </div>
+        </fieldset>
+
+        <!-- Category: Quizzes -->
+        <fieldset class="category-section">
+            <legend>Quizzes</legend>
+            <div class="weight-setting">
+                <label for="quiz-weight">Category Weight (%):</label>
+                <input type="number" id="quiz-weight" min="0" max="100" placeholder="e.g., 15" value="15">
+            </div>
+            <div class="inputs-grid">
+                <input type="text" id="quiz1" placeholder="Quiz 1">
+                <input type="text" id="quiz2" placeholder="Quiz 2">
+                <input type="text" id="quiz3" placeholder="Quiz 3">
+                <input type="text" id="quiz4" placeholder="Quiz 4">
+            </div>
+        </fieldset>
+
+        <!-- Category: Assignments -->
+        <fieldset class="category-section">
+            <legend>Assignments</legend>
+            <div class="weight-setting">
+                <label for="assignment-weight">Category Weight (%):</label>
+                <input type="number" id="assignment-weight" min="0" max="100" placeholder="e.g., 20" value="20">
+            </div>
+            <div class="inputs-grid">
+                <input type="text" id="assign1" placeholder="Assignment 1">
+                <input type="text" id="assign2" placeholder="Assignment 2">
+                <input type="text" id="assign3" placeholder="Assignment 3">
+                <input type="text" id="assign4" placeholder="Assignment 4">
+            </div>
+        </fieldset>
+
+        <!-- Category: Projects -->
+        <fieldset class="category-section">
+            <legend>Projects</legend>
+            <div class="weight-setting">
+                <label for="project-weight">Category Weight (%):</label>
+                <input type="number" id="project-weight" min="0" max="100" placeholder="e.g., 20" value="20">
+            </div>
+            <div class="inputs-grid">
+                <input type="text" id="project1" placeholder="Project 1">
+                <input type="text" id="project2" placeholder="Project 2">
+                <input type="text" id="project3" placeholder="Project 3">
+                <input type="text" id="project4" placeholder="Project 4">
+            </div>
+        </fieldset>
+
+        <!-- Category: Exams -->
+        <fieldset class="category-section">
+            <legend>Exams</legend>
+            <div class="weight-setting">
+                <label for="exam-weight">Category Weight (%):</label>
+                <input type="number" id="exam-weight" min="0" max="100" placeholder="e.g., 20" value="20">
+            </div>
+            <div class="inputs-grid">
+                <input type="text" id="exam1" placeholder="Exam 1">
+                <input type="text" id="exam2" placeholder="Exam 2">
+                <input type="text" id="exam3" placeholder="Exam 3">
+                <input type="text" id="exam4" placeholder="Exam 4">
+            </div>
+        </fieldset>
+
+        <!-- Action Button -->
+        <div class="button-container">
+            <button id="calculate-btn">Calculate Final Grade</button>
+        </div>
+
+        <!-- Output Breakdown Section -->
+        <div id="results-section" class="results-box hidden">
+            <h2>Results Breakdown</h2>
+            <ul id="breakdown-list">
+                <!-- JavaScript will inject category percentages here -->
+            </ul>
+            <div class="final-score">
+                <h3>Overall Grade: <span id="overall-percentage">0%</span></h3>
+                <h3>Final Letter Grade: <span id="letter-grade">-</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
